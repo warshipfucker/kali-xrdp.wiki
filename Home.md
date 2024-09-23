@@ -1,4 +1,33 @@
 Welcome to the kali-xrdp wiki!
+# Quick pull & run
+
+### Pull image
+'''
+docker pull ghcr.io/warshipfucker/kali-xrdp:main
+'''
+### Run container
+'''
+docker run -it --name kali-xrdp -v C:\dev-env\volumes\kali/run:/run -v C:\dev-env\volumes\kali/home:/home -v C:\dev-env\volumes\kali/mnt:/mnt  -v C:\dev-env\volumes\kali/opt:/opt -p 3390:3389 -p 2222:22  -p 8081:8080  ghcr.io/warshipfucker/kali-xrdp:main kali kali yes 
+'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### Problems
 ##### After restart, service did not running
 exec in container following commands
